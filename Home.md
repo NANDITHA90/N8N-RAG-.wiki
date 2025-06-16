@@ -34,4 +34,5 @@
 
 ## Resources:
 
+Folder Link: [RAG Folder](https://drive.google.com/drive/folders/1CmNASeLVgYlPD2SqymtG6dPreGDIwpWD?usp=drive_link)
 
