@@ -18,6 +18,16 @@
 >
 > Have given Dataset in .txt file format (Medical Data of the Patients)
 >
-> The Dataset will be accessed from the Gmail when triggered and and then it performs the task based on the users prompts.
+> Create a .json file as per the .txt file (related to the .txt file content)
 >
-> 
+> Go to Import from File and select the .json file and upload.
+>
+> Make required changes in the N8N workflow and Execute the Workflow.
+>
+> The Dataset will be accessed from the Gmail when triggered and then it performs the task based on the users prompts.
+
+![image](https://github.com/user-attachments/assets/ef3c7904-ce85-46af-ad75-1a8144e8cd2f)
+
+![image](https://github.com/user-attachments/assets/7bf2269e-fe86-4205-8958-3a2c8f0e9101)
+
+![image](https://github.com/user-attachments/assets/fd2aabc5-85a6-4833-be2c-5da22a6b04b2)
